@@ -1,0 +1,42 @@
+{
+  "name": "uniapp-cross-package-analyzer",
+  "version": "1.0.0",
+  "description": "UniApp 跨包依赖分析 Webpack 插件，可视化分析分包之间的依赖关系",
+  "main": "src/index.js",
+  "keywords": [
+    "uniapp",
+    "webpack",
+    "plugin",
+    "analyzer",
+    "subpackage",
+    "dependency",
+    "miniprogram",
+    "小程序",
+    "分包",
+    "依赖分析"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "peerDependencies": {
+    "webpack": "^4.0.0 || ^5.0.0"
+  },
+  "dependencies": {
+    "json5": "^2.2.3",
+    "open": "^8.4.0"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ]
+}
